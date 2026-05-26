@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_context_config">
+    <sys_search_context_config action="INSERT_OR_UPDATE">
+        <attachment_limit/>
+        <collapse_attachment>true</collapse_attachment>
+        <enable_exact_match>true</enable_exact_match>
+        <evam_definition display_value="[NAVA] Virtual Agent Search">b224e17e530020103296ddeeff7b123f</evam_definition>
+        <filter_genius_results_by_search_source>false</filter_genius_results_by_search_source>
+        <genius_results_limit>1</genius_results_limit>
+        <hit_highlighting>false</hit_highlighting>
+        <log_signals_server_side>false</log_signals_server_side>
+        <name>Diagnostics Content Search Application</name>
+        <search_engine>ai_search</search_engine>
+        <search_profile display_value="Diagnostics Content Search Profile">6dedf7608742cd50b6edcbfc0ebb358f</search_profile>
+        <search_results_limit>50</search_results_limit>
+        <show_disabled_facets>false</show_disabled_facets>
+        <show_tab_counts>true</show_tab_counts>
+        <spell_check>true</spell_check>
+        <suggestions_to_show_limit>10</suggestions_to_show_limit>
+        <sys_class_name>sys_search_context_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-03-02 13:36:53</sys_created_on>
+        <sys_id>113e3f608742cd50b6edcbfc0ebb350e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Diagnostics Content Search Application</sys_name>
+        <sys_package display_value="Conversational Interfaces - Diagnostics" source="sn_ci_diagnostics">434a64fd531db410f738ddeeff7b12c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Conversational Interfaces - Diagnostics">434a64fd531db410f738ddeeff7b12c7</sys_scope>
+        <sys_update_name>sys_search_context_config_113e3f608742cd50b6edcbfc0ebb350e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-04-04 10:11:05</sys_updated_on>
+        <ts_index_group/>
+        <view/>
+    </sys_search_context_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=113e3f608742cd50b6edcbfc0ebb350e"/>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Conversational Interfaces - Diagnostics">434a64fd531db410f738ddeeff7b12c7</claim_owner_scope>
+        <claim_timestamp>19e65a7ab3a0000001</claim_timestamp>
+        <metadata_update_name>sys_search_context_config_113e3f608742cd50b6edcbfc0ebb350e</metadata_update_name>
+        <previous_claim_app_version>2.2.1</previous_claim_app_version>
+        <previous_claim_name>Conversational Interfaces - Diagnostics</previous_claim_name>
+        <previous_claim_scope>434a64fd531db410f738ddeeff7b12c7</previous_claim_scope>
+        <sys_created_by>maint</sys_created_by>
+        <sys_created_on>2026-05-26 18:59:07</sys_created_on>
+        <sys_id>d002f6de01850790f877357e6a6fb2eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>maint</sys_updated_by>
+        <sys_updated_on>2026-05-26 18:59:07</sys_updated_on>
+    </sys_claim>
+</record_update>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile">
+    <ais_search_profile action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <creator_source/>
+        <description/>
+        <exclude_from_evaluation>false</exclude_from_evaluation>
+        <genius_result_assembly/>
+        <label>Diagnostics Content Search Profile</label>
+        <name>sn_ci_diagnostics_diagnostics_content_search_profile</name>
+        <publish_id>8eeda984-f06c-46c8-9193-19f951c505eb</publish_id>
+        <qna_model_id>bert-qa-model-1.1.6</qna_model_id>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_search_profile</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-03-02 13:35:29</sys_created_on>
+        <sys_id>6dedf7608742cd50b6edcbfc0ebb358f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Diagnostics Content Search Profile</sys_name>
+        <sys_package display_value="Conversational Interfaces - Diagnostics" source="sn_ci_diagnostics">434a64fd531db410f738ddeeff7b12c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Conversational Interfaces - Diagnostics">434a64fd531db410f738ddeeff7b12c7</sys_scope>
+        <sys_update_name>ais_search_profile_6dedf7608742cd50b6edcbfc0ebb358f</sys_update_name>
+        <sys_updated_by>GenesisAbruzzese@stockx.com</sys_updated_by>
+        <sys_updated_on>2023-10-14 15:20:36</sys_updated_on>
+    </ais_search_profile>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="Conversational Interfaces - Diagnostics">434a64fd531db410f738ddeeff7b12c7</claim_owner_scope>
+        <claim_timestamp>18f15a635e90000001</claim_timestamp>
+        <metadata_update_name>ais_search_profile_6dedf7608742cd50b6edcbfc0ebb358f</metadata_update_name>
+        <previous_claim_app_version>2.1.6</previous_claim_app_version>
+        <previous_claim_name>Conversational Interfaces - Diagnostics</previous_claim_name>
+        <previous_claim_scope>434a64fd531db410f738ddeeff7b12c7</previous_claim_scope>
+        <sys_created_by>COzust-ADM@stockx.com</sys_created_by>
+        <sys_created_on>2024-04-25 14:26:05</sys_created_on>
+        <sys_id>89a1f6911bfd8610e4a9fc8e034bcb89</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>COzust-ADM@stockx.com</sys_updated_by>
+        <sys_updated_on>2024-04-25 14:26:05</sys_updated_on>
+    </sys_claim>
+</record_update>
